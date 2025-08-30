@@ -1,0 +1,7 @@
+order_id,date,customer,qty,unit_price,country
+1001,2025-08-01,Alice,3,29.90,BR
+1002,2025-08-01,Bob,1,199.00,BR
+1003,2025-08-02,Carlos,2,15.50,BR
+1004,2025-08-03,Alice,5,9.99,AR
+1005,2025-08-03,Diana,1,120.00,CL
+1006,2025-08-04,Ernesto,4,12.35,BR

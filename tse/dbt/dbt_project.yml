@@ -1,0 +1,14 @@
+﻿name: "tse_bu_2022"
+version: "1.0.0"
+config-version: 2
+profile: "tse_bu"
+model-paths: ["models"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+models:
+  tse_bu_2022:
+    +materialized: table
+    staging:
+      +schema: staging
+    marts:
+      +schema: analytics

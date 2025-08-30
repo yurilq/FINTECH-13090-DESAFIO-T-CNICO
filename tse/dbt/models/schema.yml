@@ -1,0 +1,25 @@
+﻿version: 2
+models:
+  - name: stg_bu_votes
+    columns:
+      - name: nr_turno
+        tests:
+          - not_null
+          - accepted_values:
+              values: [1,2]
+      - name: sg_uf
+        tests: [not_null]
+      - name: nm_municipio
+        tests: [not_null]
+      - name: ds_cargo_pergunta
+        tests: [not_null]
+      - name: nr_votavel
+        tests: [not_null]
+      - name: nm_votavel
+        tests: [not_null]
+      - name: qt_votos
+        tests: [not_null]
+  - name: fct_eleicao
+  - name: mart_resultado_geral_br
+  - name: mart_resultado_por_estado
+  - name: mart_resultado_por_municipio
